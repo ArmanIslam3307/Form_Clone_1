@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form-Test</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- npx @tailwindcss/cli -i ./src/input.css -o ./dist/style.css --watch -->
+    
+    <div class="wrap w-[800px] m-auto mt-[50px] flex justify-evenly  border-black rounded-sm border overflow-hidden">
+        <div class="signup bg-black px-[30px] py-[50px] w-[45%]">
+            
+            <h2 class="text-2xl uppercase font-bold pb-10 text-white pt-10"><i class="fa-brands fa-html5 text-4xl text-red-800"></i>Top Html</h2>
+
+
+
+            <p class="text-[14px] text-white pb-5">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+            <div class="btnArea m-auto pt-5">
+                <button class="block bg-blue-700 px-[30px] py-2.5 m-auto text-white rounded-sm cursor-pointer"><i class="fa-brands fa-facebook"></i> Sign-in with Facebook</button><br>
+                <button class="block cursor-pointer bg-blue-300 px-10 py-2.5 m-auto text-white rounded-sm"><i class="text-blue-700 fa-brands fa-twitter"></i> Sign-in with Twitter</button><br>
+                <button class="block bg-red-800 cursor-pointer px-10 py-2.5 m-auto text-white rounded-sm "><i class="fa-brands fa-google"></i> Sign-in with Google</button>
+            </div>
+        </div>
+        <div class="formsection  bg-white px-5 py-[50px] w-[55%] ">
+            <form action="#">
+                <h2 class="text-3xl font-bold text-center">Login To Your account</h2>
+                <p class="text-[14px] text-center mt-2">Dont have an account? <span><a href="#" class="text-blue-500">Sign up Face!</a></span></p>
+
+                <div class="relative mb-5">
+                    <input type="email" name="email" id="email" placeholder="Email-Address" class="p-5 shadow-2xl w-[95%] m-auto block border border-black mt-7 pl-10 rounded-sm text-gray-500">
+
+                    <div class="icon absolute top-5 left-2.5 pl-3">
+                        <i class="fa-solid fa-envelopes-bulk text-gray-500"></i>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <input type="password" name="pass" id="pass" placeholder="Password" class="p-5 shadow-2xl mb-[15px]  w-[95%] m-auto block border border-black pl-10 rounded-sm text-gray-500">
+                     <div class="icon absolute top-5 left-2.5 pl-3">
+                       <i class="fa-solid fa-lock text-gray-500"></i>
+                    </div>
+                </div>
+
+
+                <div class="remember flex justify-between ml-5">
+                    <div>
+                        <input type="checkbox" name="chk" id="chk">
+                    <label for="chk">Remember me</label>
+                    </div>
+
+                    <a href="#" class="text-blue-500">Forgot Password</a>
+                </div>
+                <div class="btn mt-5">
+                    <button class="block bg-blue-700 px-[30px] py-2.5 m-auto text-white cursor-pointer w-[95%] mt-5v rounded-sm">Login With Email</button>
+                </div>
+
+             </form>
+        </div>
+    </div>
+
+
+</body>
+</html>
